@@ -1,0 +1,6 @@
+{
+  "name": "커튼콜 (CurtainCall)",
+  "description": "웃돈 없는 문화생활 티켓 정가 양도 및 에스크로 안전거래 모바일 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
